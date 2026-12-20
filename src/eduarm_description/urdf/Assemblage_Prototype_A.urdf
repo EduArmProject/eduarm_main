@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="Assemblage_Prototype_A">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.127212410946289 -0.0461155071631341 1.05485340776069"
+        rpy="0 0 0" />
+      <mass
+        value="0.25131733352947" />
+      <inertia
+        ixx="0.000131107693362377"
+        ixy="2.18795985177991E-07"
+        ixz="2.93211781879926E-08"
+        iyy="0.000208910498636605"
+        iyz="-2.64000266974534E-08"
+        izz="0.000132125137527038" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Assemblage_Prototype_A/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Assemblage_Prototype_A/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="joint_epaule">
+    <inertial>
+      <origin
+        xyz="0.0394641596423085 -0.0256751258576633 -0.0296721710233518"
+        rpy="0 0 0" />
+      <mass
+        value="0.374977682278632" />
+      <inertia
+        ixx="0.000317726744644985"
+        ixy="-1.06108589091197E-06"
+        ixz="2.24844126510524E-05"
+        iyy="0.000492727829497023"
+        iyz="9.25278755632389E-07"
+        izz="0.000331506454700722" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Assemblage_Prototype_A/meshes/joint_epaule.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.752941176470588 0.752941176470588 0.752941176470588 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Assemblage_Prototype_A/meshes/joint_epaule.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="epaule"
+    type="continuous">
+    <origin
+      xyz="-0.12726 -1.0549 0"
+      rpy="-3.1416 -0.92709 2.6528" />
+    <parent
+      link="base_link" />
+    <child
+      link="joint_epaule" />
+    <axis
+      xyz="0.79987 0 -0.60017" />
+  </joint>
+  <link
+    name="joint1">
+    <inertial>
+      <origin
+        xyz="-0.0783582411597819 7.85381381041006E-08 0.0146947181988774"
+        rpy="0 0 0" />
+      <mass
+        value="0.144510514246926" />
+      <inertia
+        ixx="6.78970164610031E-05"
+        ixy="-3.30600893788276E-11"
+        ixz="5.17105353467404E-06"
+        iyy="0.000731111478807307"
+        iyz="2.4787583227312E-11"
+        izz="0.000794513093309248" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Assemblage_Prototype_A/meshes/joint1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.894117647058823 0.894117647058823 0.894117647058823 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://Assemblage_Prototype_A/meshes/joint1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Joint_v1"
+    type="continuous">
+    <origin
+      xyz="0.047056 0 -0.035448"
+      rpy="1.5708 -0.50734 3.1416" />
+    <parent
+      link="joint_epaule" />
+    <child
+      link="joint1" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+</robot>
